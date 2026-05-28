@@ -281,6 +281,9 @@ def _watchlist_loop() -> None:
         time.sleep(0.1)
 
 
+watchlist_thread = threading.Thread(target=_watchlist_loop, daemon=True)
+watchlist_thread.start()
+
 # ── Proto helpers ─────────────────────────────────────────────────────────────
 
 class ProtoDecodeError(ValueError):
