@@ -1,0 +1,13 @@
+{
+  "accounts": [
+    {
+      "id": "bot1",
+      "name": "Bot Account 1",
+      "bot_uid": "4372387930",
+      "bot_password": "DELTA_ZS80F_BY_KALLU_CODEX_3YW59"
+    }
+  ],
+  "active_account": "bot1",
+  "admin_password": "JIHAD121"
+}
+
