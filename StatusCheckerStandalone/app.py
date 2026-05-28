@@ -280,6 +280,9 @@ def _watchlist_loop() -> None:
             print(f"[Watchlist] Refresh failed: {exc}")
         time.sleep(0.1)
 
+watchlist_thread = threading.Thread(target=_watchlist_loop, daemon=True)
+watchlist_thread.start()
+
 
 # ── Proto helpers ─────────────────────────────────────────────────────────────
 
